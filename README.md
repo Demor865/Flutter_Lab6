@@ -1,17 +1,36 @@
-# mood_app_fio
+# Mood App — Смена настроения
 
-A new Flutter project.
+Приложение показывает случайное настроение с картинкой и подписью.
+При нажатии кнопки выбирается новое настроение из списка.
 
-## Getting Started
+## Автор
 
-This project is a starting point for a Flutter application.
+<Колесников Влад>, группа <ИСП-241>, дата сдачи <28.11.2026>
 
-A few resources to get you started if this is your first Flutter project:
+## Стек
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- Платформа: Web (Chrome)
+- IDE: VS Code
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Скриншот
+
+![Скриншот](img/step2_Колесников.png)
+
+## Структура проекта
+
+- `lib/main.dart` — точка входа, MaterialApp
+- `lib/mood_page.dart` — StatefulWidget, хранит индекс настроения и меняет его через setState
+- `lib/mood_card.dart` — StatelessWidget карточки настроения, данные передаются через конструктор
+- `lib/gradient_background.dart` — StatelessWidget с LinearGradient фоном
+- `assets/images/` — картинки настроений
+
+## Как запустить
+
+```bash
+git clone <https://github.com/Demor865/Flutter_Lab6.git>
+cd mood_app_fio
+flutter pub get
+flutter run -d chrome
+```
